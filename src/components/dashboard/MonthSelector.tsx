@@ -54,6 +54,8 @@ export function MonthSelector({
               aria-hidden="true"
             />
             <select
+              id="month-selector"
+              name="selectedMonth"
               aria-label="Select month"
               value={selectedMonth}
               onChange={(e) => onSelectMonth(e.target.value)}

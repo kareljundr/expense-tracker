@@ -69,6 +69,8 @@ export function TransactionFilters({
             aria-hidden="true"
           />
           <input
+            id="tx-search"
+            name="search"
             type="search"
             aria-label="Search transactions"
             placeholder="Search description, category, or notes..."
@@ -118,6 +120,8 @@ export function TransactionFilters({
         {/* Category filter */}
         <div className="lg:col-span-2">
           <select
+            id="tx-filter-category"
+            name="category"
             aria-label="Filter by category"
             value={filters.category}
             onChange={(e) =>
@@ -144,6 +148,8 @@ export function TransactionFilters({
             aria-hidden="true"
           />
           <select
+            id="tx-sort-by"
+            name="sortBy"
             aria-label="Sort transactions"
             value={filters.sortBy}
             onChange={(e) =>
