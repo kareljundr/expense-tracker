@@ -39,7 +39,14 @@ A modern, responsive personal finance and expense management web application bui
 
 ## Screenshots
 
-> Add your Edge/browser screenshots (`dashboard-light.png`, `dashboard-dark.png`, `mobile-view.png`) to `docs/screenshots/` to display live previews here.
+### Desktop — Light Mode
+![LedgerFlow Desktop Light Mode](docs/screenshots/dashboard-light.png)
+
+### Desktop — Dark Mode
+![LedgerFlow Desktop Dark Mode](docs/screenshots/dashboard-dark.png)
+
+### Mobile Responsive View
+<img src="docs/screenshots/mobile-view.png" alt="LedgerFlow Mobile View" width="380" />
 
 ---
 
